@@ -248,23 +248,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     8. Render સ્નેહાધિન Family List
-     ------------------------------------------------------------------------ */
-  const snehadhinEl = document.getElementById("snehadhin-list");
-  if (snehadhinEl && Array.isArray(cfg.snehadhin)) {
-    snehadhinEl.innerHTML = cfg.snehadhin
-      .map(
-        (pair) => `
-          <li class="snehadhin-row">
-            <span>${pair.left}</span>
-            <span>${pair.right}</span>
-          </li>`
-      )
-      .join("");
-  }
-
-  /* ------------------------------------------------------------------------
-     9. Render Memories Photo Carousel
+     8. Render Memories Photo Carousel
      ------------------------------------------------------------------------ */
   const memoriesEl = document.getElementById("memories-carousel");
   if (memoriesEl) {
