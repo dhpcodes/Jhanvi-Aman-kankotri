@@ -1845,13 +1845,18 @@ html.is-open .kankotri-shell {
 }
 
 .book__couple--sm {
-  font-size: 1.02rem;
+  font-size: 0.96rem;
   line-height: 1.5;
 }
 
 .book__inner-couple--sm {
-  font-size: 1.24rem;
-  line-height: 1.48;
+  font-size: 1.12rem;
+  line-height: 1.5;
+}
+
+.scratch-wrap__title--sm {
+  font-size: clamp(1.16rem, 4.8vw, 1.42rem);
+  line-height: 1.5;
 }
 
 /* Ensure longer names wrap gracefully on mobile */
