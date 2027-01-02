@@ -322,7 +322,10 @@
 
       card.classList.remove("is-started", "is-revealed");
       if (resetBtn) resetBtn.hidden = true;
-      if (hint) hint.textContent = "સોનેરી કાર્ડ પર આંગળી ફેરવીને શુભ તારીખ જુઓ";
+      if (hint) {
+        hint.textContent = "";
+        hint.hidden = true;
+      }
     };
 
     paintFoil();
@@ -369,7 +372,10 @@
       }
       if (total > 0 && clear / total > 0.42) {
         card.classList.add("is-revealed");
-        if (hint) hint.textContent = "આપનું હાર્દિક સ્વાગત છે — ૨૬ જાન્યુઆરી ૨૦૨૭!";
+        if (hint) {
+          hint.textContent = "આપનું હાર્દિક સ્વાગત છે — ૨૬ જાન્યુઆરી ૨૦૨૭!";
+          hint.hidden = false;
+        }
         if (resetBtn) resetBtn.hidden = false;
         launchPetals(30);
       }
