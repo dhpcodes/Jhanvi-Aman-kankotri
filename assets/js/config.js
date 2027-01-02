@@ -119,7 +119,7 @@ window.KANKOTRI_CONFIG = {
     primary: {
       badge: "લગ્ન પ્રસંગ (ગૃહશાંતિ, ભોજન સમારંભ & હસ્ત મેળાપ)",
       name: "PCC ક્રિકેટ ગ્રાઉન્ડ પર :",
-      address: "લાજપોર-કનસાડ રોડ (લાજપોર)",
+      address: "લાજપોર-કનસાડ રોડ (લાજપોર), તા. ચોર્યાસી, જી. સુરત - ૩૯૪૨૩૫.",
       mapUrl: "https://maps.app.goo.gl/nSKRUetC2HQKUJd36?g_st=aw",
       embedUrl: "https://maps.google.com/maps?q=21.063313,72.891429&t=&z=15&ie=UTF8&iwloc=&output=embed",
     },
