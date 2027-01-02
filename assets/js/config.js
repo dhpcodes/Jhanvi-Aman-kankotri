@@ -88,7 +88,7 @@ window.KANKOTRI_CONFIG = {
       date: "તા. ૨૬-૦૧-૨૦૨૭",
       day: "મંગળવાર",
       time: "બપોરે ૧૨:૩૦ કલાકે",
-      venue: "PCC ક્રિકેટ ગ્રાઉન્ડ પર, લાજપોર કનસાડ રોડ (લાજપોર)",
+      venue: "PCC ક્રિકેટ ગ્રાઉન્ડ પર, લાજપોર-કનસાડ રોડ (લાજપોર)",
       icon: "pithi",
     },
     {
@@ -98,7 +98,7 @@ window.KANKOTRI_CONFIG = {
       date: "તા. ૨૬-૦૧-૨૦૨૭",
       day: "મંગળવાર",
       time: "સાંજે ૫:૦૦ કલાકે",
-      venue: "PCC ક્રિકેટ ગ્રાઉન્ડ પર, લાજપોર કનસાડ રોડ (લાજપોર)",
+      venue: "PCC ક્રિકેટ ગ્રાઉન્ડ પર, લાજપોર-કનસાડ રોડ (લાજપોર)",
       icon: "dining",
     },
     {
@@ -108,7 +108,7 @@ window.KANKOTRI_CONFIG = {
       date: "તા. ૨૬-૦૧-૨૦૨૭",
       day: "મંગળવાર",
       time: "રાત્રે ૮:૦૦ કલાકે",
-      venue: "PCC ક્રિકેટ ગ્રાઉન્ડ પર, લાજપોર કનસાડ રોડ (લાજપોર)",
+      venue: "PCC ક્રિકેટ ગ્રાઉન્ડ પર, લાજપોર-કનસાડ રોડ (લાજપોર)",
       highlight: true,
       icon: "rings",
     },
@@ -119,7 +119,7 @@ window.KANKOTRI_CONFIG = {
     primary: {
       badge: "લગ્ન પ્રસંગ (ગૃહશાંતિ, ભોજન સમારંભ & હસ્ત મેળાપ)",
       name: "PCC ક્રિકેટ ગ્રાઉન્ડ પર :",
-      address: "લાજપોર કનસાડ રોડ (લાજપોર)",
+      address: "લાજપોર-કનસાડ રોડ (લાજપોર)",
       mapUrl: "https://maps.app.goo.gl/nSKRUetC2HQKUJd36?g_st=aw",
       embedUrl: "https://maps.google.com/maps?q=21.063313,72.891429&t=&z=15&ie=UTF8&iwloc=&output=embed",
     },
