@@ -2209,13 +2209,13 @@ html.is-open .kankotri-shell {
   line-height: 1.4;
 }
 
-/* Spacious lower silk panel (42% to 84.5%) */
+/* Spacious lower silk panel (41.5% to 86%) */
 .book__brocade-lower {
   position: absolute;
-  top: 42.2%;
-  bottom: 15.2%;
-  left: 11.5%;
-  right: 11.5%;
+  top: 41.5%;
+  bottom: 13.8%;
+  left: 9.5%;
+  right: 9.5%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2239,11 +2239,11 @@ html.is-open .kankotri-shell {
   width: 100%;
 }
 
-.book__brocade-title--calligraphy {
+.book__brocade-title {
   margin: 0;
-  font-family: "Shrikhand", "Noto Serif Gujarati", Georgia, serif;
+  font-family: var(--font-serif);
   font-size: clamp(1.62rem, 7.2vw, 2.08rem);
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1.32;
   letter-spacing: 0;
   background: linear-gradient(180deg, #fff4cb 0%, #e7c26c 52%, #c99438 100%);
@@ -2253,13 +2253,6 @@ html.is-open .kankotri-shell {
   filter: drop-shadow(0 2px 6px rgba(26, 2, 6, 0.72));
 }
 
-.book__brocade-swoosh {
-  width: 68%;
-  height: 11px;
-  margin-top: -2px;
-  opacity: 0.9;
-}
-
 .book__brocade-couple-row {
   display: flex;
   align-items: center;
@@ -2267,42 +2260,30 @@ html.is-open .kankotri-shell {
   flex-wrap: nowrap;
   gap: 5px;
   width: 100%;
-  margin: 2px 0;
+  margin: 0;
 }
 
 .book__brocade-name {
   white-space: nowrap;
   font-family: var(--font-serif);
-  font-size: clamp(0.58rem, 2.55vw, 0.73rem);
+  font-size: clamp(0.68rem, 2.9vw, 0.84rem);
   font-weight: 700;
   color: #fff6e8;
   text-shadow: 0 1px 5px rgba(26, 2, 6, 0.75);
   line-height: 1.4;
 }
 
-.book__brocade-sange {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+/* Foil-stamped bride & groom icon blended seamlessly onto maroon silk */
+.book__brocade-couple-icon {
+  width: clamp(36px, 12vw, 44px);
+  height: auto;
   flex-shrink: 0;
-  color: #f2dc9b;
-  padding: 0 2px;
-}
-
-.book__brocade-sange svg {
-  width: 13px;
-  height: 13px;
-  filter: drop-shadow(0 1px 3px rgba(26, 2, 6, 0.7));
-}
-
-.book__brocade-sange small {
-  font-family: var(--font-serif);
-  font-size: 0.52rem;
-  font-weight: 700;
-  line-height: 1.15;
-  margin-top: 1px;
-  color: #f6e4b2;
+  mix-blend-mode: screen;
+  /* Flip horizontally so bride is on left next to જહાન્વીકુમારી and groom on right next to અમનકુમાર */
+  transform: scaleX(-1);
+  opacity: 0.96;
+  pointer-events: none;
+  user-select: none;
 }
 
 .book__brocade-rule {
