@@ -2142,3 +2142,8 @@ html.is-open .kankotri-shell {
   letter-spacing: 0.03em;
   line-height: 1.4;
 }
+
+/* Spacing when stacking matching venue cards */
+.venue-card--spaced {
+  margin-top: 16px;
+}

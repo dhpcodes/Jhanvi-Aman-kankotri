@@ -117,17 +117,18 @@ window.KANKOTRI_CONFIG = {
   // ---- શુભ સ્થળો ----
   venues: {
     primary: {
-      badge: "લગ્ન સ્થળ (ગૃહશાંતિ, ભોજન સમારંભ & હસ્ત મેળાપ)",
-      name: "PCC ક્રિકેટ ગ્રાઉન્ડ",
+      badge: "લગ્ન પ્રસંગ (ગૃહશાંતિ, ભોજન સમારંભ & હસ્ત મેળાપ)",
+      name: "PCC ક્રિકેટ ગ્રાઉન્ડ પર :",
       address: "લાજપોર કનસાડ રોડ (લાજપોર)",
       mapUrl: "https://maps.app.goo.gl/nSKRUetC2HQKUJd36?g_st=aw",
       embedUrl: "https://maps.google.com/maps?q=21.063313,72.891429&t=&z=15&ie=UTF8&iwloc=&output=embed",
     },
     residence: {
-      badge: "નિવાસ સ્થાન (મંડપ મુહૂર્ત, રાસ ગરબા & ગીત ગુંજન)",
-      name: "સોમનાથ ફળીયુ, લાજપોર",
-      address: "મુ.પો. લાજપોર, સોમનાથ ફળીયુ, તા. ચોર્યાસી, જી. સુરત - ૩૯૪૨૩૫.",
+      badge: "માંગલિક પ્રસંગો (મંડપ મુહૂર્ત, રાસ ગરબા અને ગીત ગુંજન)",
+      name: "અમારા નિવાસ સ્થાને :",
+      address: "મુ.પો. સોમનાથ ફળીયુ, લાજપોર, તા. ચોર્યાસી, જી. સુરત - ૩૯૪૨૩૫.",
       mapUrl: "https://maps.app.goo.gl/57EUG3Vgd7AKxErS7?g_st=aw",
+      embedUrl: "https://maps.google.com/maps?q=3V6X%2BG5C+Somnath+Faliyu,+Lajpur,+Gujarat+394235&t=&z=15&ie=UTF8&iwloc=&output=embed",
     },
   },
 
