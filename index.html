@@ -29,7 +29,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@500;600;700&family=Noto+Serif+Gujarati:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <link rel="preload" as="image" href="assets/images/book-cover-brocade.jpg">
+  <link rel="stylesheet" href="assets/css/style.css?v=4">
 
   <script>
     document.documentElement.classList.add('is-sealed');
@@ -103,49 +104,30 @@
           </div>
         </div>
 
-        <!-- Front Royal Crimson Hardcover -->
-        <div class="book__cover">
+        <!-- Ivory-gold satin ribbon bookmark peeking below the bottom edge -->
+        <span class="book__ribbon" aria-hidden="true"></span>
+
+        <!-- Front Royal Silk Brocade & Heritage Filigree Hardcover (Option 3) -->
+        <div class="book__cover book__cover--brocade">
           <div class="book__spine-shadow" aria-hidden="true"></div>
-          <div class="book__frame-outer">
-            <div class="book__frame-inner">
-              <span class="book__corner book__corner--tl" aria-hidden="true"></span>
-              <span class="book__corner book__corner--tr" aria-hidden="true"></span>
-              <span class="book__corner book__corner--bl" aria-hidden="true"></span>
-              <span class="book__corner book__corner--br" aria-hidden="true"></span>
 
-              <p class="book__blessing" data-bind="primaryBlessing">॥ શ્રી ગણેશાય નમઃ ॥</p>
+          <div class="book__brocade-content">
+            <p class="book__brocade-blessing" data-bind="primaryBlessing">॥ શ્રી ગણેશાય નમઃ ॥</p>
 
-              <!-- Sacred Gold Ganesha Crest -->
-              <svg class="ganesha-emblem" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#F7E5AE"/>
-                    <stop offset="45%" stop-color="#D8B25C"/>
-                    <stop offset="75%" stop-color="#F2DC9B"/>
-                    <stop offset="100%" stop-color="#B88E38"/>
-                  </linearGradient>
-                </defs>
-                <circle cx="50" cy="50" r="44" stroke="url(#goldFoil)" stroke-width="1" stroke-dasharray="2.5 3" opacity="0.72"/>
-                <circle cx="50" cy="50" r="39" stroke="url(#goldFoil)" stroke-width="0.7" opacity="0.45"/>
-                <path d="M40 23c2-7 18-7 20 0M44 19l6-6 6 6" stroke="url(#goldFoil)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M50 24c-10 0-17 7-17 16 0 7 4 12 9 14-3 5-2 13 3 16.5 4 3 11 2 13-3 2-5-3.5-8.5-7.5-7.5" stroke="url(#goldFoil)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M33 38c-7-4-13 1-12 7 1 6 7 8 12 5" stroke="url(#goldFoil)" stroke-width="2.3" stroke-linecap="round"/>
-                <path d="M67 38c7-4 13 1 12 7-1 6-7 8-12 5" stroke="url(#goldFoil)" stroke-width="2.3" stroke-linecap="round"/>
-                <path d="M48 31l2 3.5 2-3.5" stroke="url(#goldFoil)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M42.5 37.5h3.5M54 37.5h3.5" stroke="url(#goldFoil)" stroke-width="2" stroke-linecap="round"/>
-                <path d="M37 78c6 3.5 20 3.5 26 0" stroke="url(#goldFoil)" stroke-width="1.6" stroke-linecap="round"/>
-                <circle cx="50" cy="83" r="1.8" fill="url(#goldFoil)"/>
-              </svg>
-
-              <p class="book__shloka" data-bind-html="sanskritShloka"></p>
-              <h1 class="book__title" data-bind="coverTitle">શુભ વિવાહ</h1>
-              <div class="book__rule" aria-hidden="true">
+            <div class="book__brocade-lower">
+              <p class="book__brocade-shloka" data-bind-html="sanskritShloka"></p>
+              <div class="book__brocade-rule" aria-hidden="true">
                 <span></span><i></i><span></span>
               </div>
-              <p class="book__couple book__couple--sm">ચિ. જહાન્વીકુમારી<br>સંગે ચિ. અમનકુમાર</p>
-              <p class="book__date">તા. ૨૬-૦૧-૨૦૨૭</p>
+              <h1 class="book__brocade-title" data-bind="coverTitle">શુભ વિવાહ</h1>
+              <div class="book__brocade-rule book__brocade-rule--tight" aria-hidden="true">
+                <span></span><i></i><span></span>
+              </div>
+              <p class="book__brocade-couple">ચિ. જહાન્વીકુમારી<br>સંગે ચિ. અમનકુમાર</p>
+              <p class="book__brocade-date">તા. ૨૬-૦૧-૨૦૨૭</p>
             </div>
           </div>
+
           <div class="book__sheen" aria-hidden="true"></div>
         </div>
 
@@ -539,7 +521,7 @@
 
   </main>
 
-  <script src="assets/js/config.js?v=6"></script>
-  <script src="assets/js/main.js?v=3"></script>
+  <script src="assets/js/config.js?v=7"></script>
+  <script src="assets/js/main.js?v=4"></script>
 </body>
 </html>
